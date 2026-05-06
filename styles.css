@@ -1,0 +1,18 @@
+.navbar{
+    background-color: #F36830;
+}
+.navbar-brand{
+    color: #ffffff;
+}
+.navbar-nav .nav-link.active{
+    color: blue;
+}
+.btn-outline-success{
+    color: blue;
+    background-color: deeppink;
+    border: 1px solid black;
+}
+.btn-outline-success:hover{
+    background:#ffffff;
+    color: black;
+}
